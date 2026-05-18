@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satış Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>📊 SatışPanel</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Məhsullar</li>
+            <li>Müştərilər</li>
+            <li>Hesabatlar</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <h1>Satış İcmalı</h1>
+            <span class="date">May 2026</span>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <p class="stat-label">Bu ay</p>
+                <p class="stat-value">2,400 ₼</p>
+                <p class="stat-change green">↑ 33% keçən aydan</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Keçən ay</p>
+                <p class="stat-value">1,800 ₼</p>
+                <p class="stat-change red">↓ 14% plandan</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">İllik cəm</p>
+                <p class="stat-value">10,900 ₼</p>
+                <p class="stat-change green">↑ 18% ötən ildən</p>
+            </div>
+            <div class="stat-card">
+                <p class="stat-label">Müştəri sayı</p>
+                <p class="stat-value">142</p>
+                <p class="stat-change green">↑ 12 yeni</p>
+            </div>
+        </div>
+
+        <div class="charts">
+            <div class="chart-card">
+                <h3>Aylıq Satış Dinamikası</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>Məhsul Paylanması</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <h3>Son Əməliyyatlar</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Müştəri</th>
+                        <th>Məhsul</th>
+                        <th>Tarix</th>
+                        <th>Məbləğ</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Əli Həsənov</td>
+                        <td>Məhsul A</td>
+                        <td>18.05.2026</td>
+                        <td>450 ₼</td>
+                        <td><span class="badge green">Tamamlandı</span></td>
+                    </tr>
+                    <tr>
+                        <td>Nigar Məmmədova</td>
+                        <td>Məhsul B</td>
+                        <td>17.05.2026</td>
+                        <td>280 ₼</td>
+                        <td><span class="badge green">Tamamlandı</span></td>
+                    </tr>
+                    <tr>
+                        <td>Rauf Əliyev</td>
+                        <td>Məhsul C</td>
+                        <td>16.05.2026</td>
+                        <td>620 ₼</td>
+                        <td><span class="badge yellow">Gözləyir</span></td>
+                    </tr>
+                    <tr>
+                        <td>Səbinə Quliyeva</td>
+                        <td>Məhsul A</td>
+                        <td>15.05.2026</td>
+                        <td>190 ₼</td>
+                        <td><span class="badge red">Ləğv edildi</span></td>
+                    </tr>
+                    <tr>
+                        <td>Tural Nəsirov</td>
+                        <td>Məhsul D</td>
+                        <td>14.05.2026</td>
+                        <td>340 ₼</td>
+                        <td><span class="badge green">Tamamlandı</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
